@@ -1,0 +1,8 @@
+{
+  "Loading document...": "در حال بارگذاری سند...",
+  "This document type cannot be displayed": "این نوع سند قابل نمایش نیست",
+  "Document content does not match its declared type": "محتوای سند با نوع اعلام‌شدهٔ آن مطابقت ندارد",
+  "Unable to retrieve this document": "دریافت این سند ممکن نیست",
+  "No viewer installed for {{mimeType}}": "نمایشگری برای {{mimeType}} نصب نشده است",
+  "Encapsulated document": "سند کپسوله‌شده"
+}

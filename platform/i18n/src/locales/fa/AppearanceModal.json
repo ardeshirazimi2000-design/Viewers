@@ -1,0 +1,12 @@
+{
+  "Appearance": "ظاهر",
+  "Theme": "پوسته",
+  "Default Theme": "پوستهٔ پیش‌فرض",
+  "Custom": "سفارشی",
+  "Custom Theme": "پوستهٔ سفارشی",
+  "Hide": "پنهان‌کردن",
+  "Apply": "اعمال",
+  "Clear": "پاک‌کردن",
+  "No valid theme tokens found": "توکن معتبری برای پوسته یافت نشد",
+  "Paste your custom theme color tokens here": "توکن‌های رنگ پوستهٔ سفارشی را اینجا جای‌گذاری کنید"
+}

@@ -1,0 +1,16 @@
+{
+  "LowFidelity": "وفاداری پایین",
+  "TransientLowFidelity": "وفاداری پایین موقت",
+  "FullFidelity": "وفاداری کامل",
+  "AriaTransient": "وفاداری تصویر: موقتاً کاهش‌یافته",
+  "AriaStanding": "وفاداری تصویر: کاهش‌یافته",
+  "AriaRecovered": "وفاداری تصویر: وضوح کامل",
+  "AriaIdle": "وفاداری تصویر",
+  "CauseDeviceLimit": "برای تناسب با محدودیت دستگاه کاهش یافته",
+  "CauseMemoryBudget": "برای تناسب با حافظهٔ موجود کاهش یافته",
+  "CausePerformance": "در حین تعامل موقتاً کاهش یافته",
+  "CauseIncompleteLoad": "جزئیات بیشتر هنوز در حال بارگذاری هستند",
+  "CauseMissingFrames": "برخی فریم‌ها موجود نیستند",
+  "CauseLossyDecode": "با کیفیت کاهش‌یافته رمزگشایی شده",
+  "CauseDisplayIssue": "مشکل در نمایش تصویر"
+}

@@ -1,3 +1,4 @@
+import fa from './fa/';
 import tr_TR from './tr-TR/';
 import ar from './ar/';
 import de from './de';
@@ -14,6 +15,7 @@ import test_lng from './test-LNG/';
 
 export default {
   ...ar,
+  ...fa,
   ...tr_TR,
   ...de,
   ...en_US,

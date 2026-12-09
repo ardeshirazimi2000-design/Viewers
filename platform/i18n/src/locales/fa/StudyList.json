@@ -1,0 +1,21 @@
+{
+  "AccessionNumber": "شمارهٔ پذیرش",
+  "ClearFilters": "پاک‌کردن پالایه‌ها",
+  "Description": "توضیحات",
+  "Empty": "خالی",
+  "Filter list to 100 studies or less to enable sorting": "برای فعال‌شدن مرتب‌سازی، فهرست را به ۱۰۰ مطالعه یا کمتر محدود کنید",
+  "Instances": "نمونه‌ها",
+  "Modality": "مودالیته",
+  "MRN": "شمارهٔ پرونده",
+  "Next": "بعدی >",
+  "No studies available": "مطالعه‌ای در دسترس نیست",
+  "Number of studies": "تعداد مطالعات",
+  "Page": "صفحه",
+  "PatientName": "نام بیمار",
+  "Previous": "< قبلی",
+  "Results per page": "نتیجه در هر صفحه",
+  "Studies": "مطالعات",
+  "StudyDate": "تاریخ مطالعه",
+  "StudyList": "فهرست مطالعات",
+  "Upload": "بارگذاری"
+}
